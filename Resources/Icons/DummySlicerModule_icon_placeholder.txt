@@ -1,0 +1,15 @@
+# This file represents a placeholder for the DummySlicerModule.png icon
+# In a real module, you would place a PNG icon file here
+# The icon should be approximately 128x128 pixels and represent your module's functionality
+# 
+# For now, this is a text placeholder. To use this module properly, you should:
+# 1. Create a 128x128 pixel PNG icon
+# 2. Name it DummySlicerModule.png 
+# 3. Place it in the Resources/Icons/ directory
+# 
+# You can use any image editor like GIMP, Photoshop, or even online tools to create the icon.
+# Common module icons in Slicer include:
+# - Medical imagery symbols (brain, heart, etc.)
+# - Tool representations (scalpel, microscope, etc.)  
+# - Abstract geometric shapes
+# - Processing workflow diagrams

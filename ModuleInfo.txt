@@ -1,0 +1,93 @@
+# Module Information File for DummySlicerModule
+
+## Basic Information
+- **Module Name**: DummySlicerModule
+- **Type**: Scripted Loadable Module
+- **Category**: Examples
+- **3D Slicer Version**: 5.0 or later
+- **Python Version**: 3.6+
+
+## Module Metadata
+- **Title**: Dummy Slicer Module
+- **Contributors**: Mohammad (Developer)
+- **Description**: A template and demonstration module for 3D Slicer development
+- **Acknowledgements**: Based on 3D Slicer template modules and community best practices
+- **License**: Apache 2.0
+
+## Dependencies
+- **3D Slicer Core Modules**: 
+  - ScriptedLoadableModule
+  - VTK
+  - MRML
+- **External Dependencies**: None (uses only standard Slicer libraries)
+
+## Module Capabilities
+- Image thresholding operations
+- GUI parameter control
+- Modern parameter node architecture
+- Comprehensive testing framework
+- Internationalization support
+
+## File Description
+
+### Core Files
+- `DummySlicerModule.py` - Main module implementation
+- `CMakeLists.txt` - Build configuration
+
+### Resources
+- `Resources/UI/DummySlicerModule.ui` - Qt Designer GUI layout
+- `Resources/Icons/` - Module icon directory
+
+### Testing
+- `Testing/Python/DummySlicerModuleTest.py` - Unit tests
+- `Testing/CMakeLists.txt` - Test configuration
+
+### Documentation
+- `README.md` - Complete module documentation
+- `ModuleInfo.txt` - This file
+
+## Usage Instructions
+
+1. **Installation**: Copy module to Slicer modules directory and add to module paths
+2. **Access**: Find under Modules → Examples → Dummy Slicer Module
+3. **Operation**: Select input/output volumes, adjust parameters, click Apply
+
+## Development Notes
+
+This module demonstrates:
+- Proper Slicer module structure
+- Parameter node usage
+- GUI/Logic separation
+- Error handling
+- Testing framework
+- Documentation standards
+
+Use this as a template for creating new Slicer modules by:
+1. Copying the entire directory structure
+2. Renaming files and classes
+3. Implementing your specific functionality
+4. Updating documentation and tests
+
+## Validation
+
+The module includes comprehensive tests that validate:
+- Module loading and initialization
+- Parameter validation
+- Core processing functionality
+- Error handling
+- GUI interactions
+
+Run tests using the Slicer Python console:
+```python
+import DummySlicerModule
+test = DummySlicerModule.DummySlicerModuleTest()
+test.runTest()
+```
+
+## Support
+
+For questions or issues:
+1. Check the README.md for detailed documentation
+2. Review the code comments for implementation details
+3. Consult the 3D Slicer documentation and community forums
+4. Use this as a learning resource for Slicer module development
